@@ -24,7 +24,7 @@
     },
     {
         "name": "ProgramModule",
-        "npm": "@openimis/fe-program@git+https://github.com/mngoe/openimis-fe-program_js.git#main-csu"
+        "npm": "@openimis/fe-program@git+https://github.com/mngoe/openimis-fe-program_js.git#test-csu"
     },
     {
         "name": "CsuModule",
